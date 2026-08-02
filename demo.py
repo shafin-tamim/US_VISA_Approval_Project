@@ -1,3 +1,4 @@
-from us_visa.logger import logging  
+from us_visa.pipline.training_pipeline import TrainingPipeline
 
-logging.info("Starting the demo script...")
+pipeline = TrainingPipeline()
+pipeline.run_pipeline()
