@@ -100,9 +100,6 @@ docker run -p 8080:8080 visa-approval-app
 - If no trained model is available, the app raises a `FileNotFoundError` during startup.
 - Adjust input preprocessing and schema definitions in `config/schema.yaml` as needed.
 
-## Project SS
-
-![US Visa Approval Screenshot](ss/Screenshot%202026-08-02%20234330.png)
 
 ## License
 
