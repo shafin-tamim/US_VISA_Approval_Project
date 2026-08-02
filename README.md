@@ -1,7 +1,4 @@
 # US Visa Approval Prediction
-
-![US Visa Approval Screenshot](ss/Screenshot 2026-08-02 234330.png)
-
 ## Overview
 
 This project provides an end-to-end machine learning application to predict whether a US visa application will be approved or denied. It includes data ingestion, validation, transformation, model training, and a FastAPI-based web interface for inference.
@@ -102,6 +99,10 @@ docker run -p 8080:8080 visa-approval-app
 - The prediction pipeline loads the latest model file from the `artifact/` directory.
 - If no trained model is available, the app raises a `FileNotFoundError` during startup.
 - Adjust input preprocessing and schema definitions in `config/schema.yaml` as needed.
+
+## Project SS
+
+![US Visa Approval Screenshot](ss/Screenshot%202026-08-02%20234330.png)
 
 ## License
 
