@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>US Visa Prediction</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>US Visa Approval Prediction</h1>
+
+    <form action="/" method="post">
+
+        <select name="continent" required>
+            <option value="" selected disabled>Select Continent</option>
+            <option value="Asia">Asia</option>
+            <option value="Africa">Africa</option>
+            <option value="Europe">Europe</option>
+            <option value="North America">North America</option>
+            <option value="South America">South America</option>
+            <option value="Oceania">Oceania</option>
+        </select>
+
+        <select name="education_of_employee" required>
+            <option value="" selected disabled>Select Education</option>
+            <option value="High School">High School</option>
+            <option value="Bachelor's">Bachelor's</option>
+            <option value="Master's">Master's</option>
+            <option value="Doctorate">Doctorate</option>
+        </select>
+
+        <select name="has_job_experience" required>
+            <option value="" selected disabled>Has Job Experience?</option>
+            <option value="Y">Yes</option>
+            <option value="N">No</option>
+        </select>
+
+        <select name="requires_job_training" required>
+            <option value="" selected disabled>Requires Job Training?</option>
+            <option value="Y">Yes</option>
+            <option value="N">No</option>
+        </select>
+
+        <input
+            type="number"
+            name="no_of_employees"
+            placeholder="Number of Employees"
+            required>
+
+        <select name="region_of_employment" required>
+            <option value="" selected disabled>Select Region</option>
+            <option value="West">West</option>
+            <option value="Northeast">Northeast</option>
+            <option value="Midwest">Midwest</option>
+            <option value="South">South</option>
+            <option value="Island">Island</option>
+        </select>
+
+        <input
+            type="number"
+            step="0.01"
+            name="prevailing_wage"
+            placeholder="Prevailing Wage"
+            required>
+
+        <select name="unit_of_wage" required>
+            <option value="" selected disabled>Unit of Wage</option>
+            <option value="Year">Year</option>
+            <option value="Month">Month</option>
+            <option value="Week">Week</option>
+            <option value="Hour">Hour</option>
+        </select>
+
+        <select name="full_time_position" required>
+            <option value="" selected disabled>Full Time Position?</option>
+            <option value="Y">Yes</option>
+            <option value="N">No</option>
+        </select>
+
+        <input
+            type="number"
+            name="company_age"
+            placeholder="Company Age"
+            required>
+
+        <button type="submit">Predict</button>
+
+    </form>
+
+    {% if prediction %}
+        <div class="result">
+            {{ prediction }}
+        </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
